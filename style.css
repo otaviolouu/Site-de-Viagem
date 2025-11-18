@@ -1,0 +1,371 @@
+* {
+	box-sizing: border-box;
+}
+
+ul{
+    list-style: none;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button{
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: 0;
+    background: #ffad15;
+    color: #F9F9FB;
+    font-family:'Courier New', Courier, monospace
+}
+
+body {
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header{
+    height: calc(100vh - 150px);
+    background: no-repeat center/cover url(img/meuheader.png);
+}
+
+header nav{
+    display: flex;
+    justify-content: space-between;
+    margin: auto 30px;
+    font-weight: bold;
+}
+
+header nav ul{
+    display: flex;
+}
+
+header nav ul li{
+    margin: 0 25px;
+}
+
+.header-content{
+    max-width: 400px;
+    margin: 150px auto;
+    text-align: center;
+}
+
+.header-content h1{
+    margin-bottom: 10px;
+    font-size: 60px;
+}
+
+.header-content p{
+   font-weight: bold;
+   font-size: 25px;
+   color: white;
+}
+
+.pacotes {
+    padding: 13px;
+    background: #ffffff;
+}
+
+.pacotes .pacotes-titulo{
+    width: 100%;
+    margin: 25px 0;
+    text-align: center;
+}
+
+.pacotes .pacotes-cards{
+    display: flex;
+    margin: auto;
+    max-width: 950px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.pacotes .card{
+    background: white;
+    width: 250px;
+    height: 350px;
+    border-radius: 24px;
+    margin: 25px;
+    position: relative;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.pacotes .card:hover{
+    transform: scale(1.1);
+}
+
+.pacotes .card .card-tag p{
+    margin: 0;
+    font-size: 10px;
+    color: #F9F9FB;
+    font-weight: bold;
+}
+
+.pacotes .card-image{
+    width: 250px;
+    height: 200px;
+    border-radius: 24px 0 0 0;
+    object-fit: cover;
+}
+
+.pacotes .card-content{
+    padding: 0 20px;
+}
+
+.pacotes .card-content ul{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.pacotes .card-content ul li {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    margin: 3px 0;
+    color: #7E7E7E;
+    font-weight: bold;
+}
+
+.pacotes .card-content li svg{
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+}
+
+.pacotes .card-content h1{
+    font-size: 18px;
+}
+
+.pacotes .card .card-bottom{
+    position: absolute;
+    top: 160px;
+    background: #0d2d74;
+    border-radius: 0 8px 8px 0;
+    padding: 5px -5px;
+
+}
+
+.servicos{
+    padding: 15px;
+}
+
+.servicos .servicos-titulo{
+    text-align: center;
+    margin: 35px ;
+}
+
+.servicos .servicos-cards{
+    padding-top: 25px;
+    display: flex;
+    max-width: 950px;
+    justify-content: center;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.servicos .card{
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 20px;
+}
+
+.servicos .card svg{
+    width: 70px;
+    height: 60px;
+    margin: 20px;
+    
+}
+
+.servicos .card svg:hover{
+ transform: scale(1.1);
+}
+
+.servicos .card h2{
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.servicos .card p {
+    color: #7E7E7E;
+    font-size: 17px;
+    text-align: center;
+}
+
+.servicos .card .card-content{
+    height: 210px;
+    text-align: center;
+}
+
+.contatos{
+    padding: 60px;
+    background: #f5f5f5;
+    
+}
+
+.contatos .contato-card{
+    width: 320px;
+    height: 170px;
+    position: absolute;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    display: flex;
+    justify-content: center;  
+  text-align: center;
+flex-direction: column;
+margin: 110px 10px;
+left: 1px;
+}
+
+.contatos .contato-card h1{
+    padding-left: 50px;
+    text-align: left;
+}
+
+.contatos .contato-card li{
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.contatos .contato-card li svg{
+    margin: 4px;
+    width: 19px;
+}
+
+
+.rodape{
+    width: 100%;
+    height: 150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-weight: bold;
+    
+}
+
+.rodape .rodape-social{
+    display: flex;
+    flex-direction: column;
+    color: #7E7E7E;
+}
+
+.rodape .rodape-social li{
+	margin: 3px 0;
+	align-items: center;
+	display: flex;
+	font-weight: bold
+   
+}
+
+.rodape .rodape-social li svg{
+	height: 16px;
+	width: 16px;
+	margin-right: 10px;
+    color: #7E7E7E;
+}
+
+.rodape nav ul{
+	margin: 5px 0;
+	display: flex;
+	flex-direction: column;
+	font-weight: bold
+    
+}
+
+.Descubra{
+    padding: 15px;
+    background: #fcfcfc;
+}
+
+.Descubra .descubra-titulo{
+    width: 100%;
+  margin: 35px 0;
+  text-align: center;
+}
+
+.Descubra .descubra-cards{
+    display: flex;
+    margin: auto;
+    max-width: 950px;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+
+.Descubra .card{
+    background: #ffffff;
+    width: 250px;
+    height: 350px;
+    border-radius: 24px;
+    margin: 25px;
+    position: relative;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+    cursor: pointer;
+}
+
+.Descubra .card:hover{
+    transform: scale(1.1);
+}
+
+.Descubra .card .card-tag p{
+    margin: 0;
+    font-size: 10px;
+    color: #F9F9FB;
+    font-weight: bold;
+}
+
+.Descubra .card-image{
+    width: 250px;
+    height: 300px;
+    border-radius: 24px 0 0 0;
+            
+}
+
+.pacotes .card-content{
+    padding: 0 20px;
+}
+
+.Descubra .card-content ul{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+}
+
+.Descubra .card-content ul li {
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    margin: -13px 0;
+    font-weight: bold;
+}
+
+.Descubra .card-content li svg{
+    width: 16px;
+    height: 16px;
+    margin-right: 10px;
+}
+
+.Descubra .card-content h1{
+    font-size: 18px;
+}
+
+.pacotes .card .card-bottom{
+    position: absolute;
+    background: #0d2d74;
+    border-radius: 0 8px 8px 0;
+    
+}
+
+button{
+    cursor: pointer;
+}
+
